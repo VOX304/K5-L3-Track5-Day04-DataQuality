@@ -2,7 +2,7 @@
 
 - **Tên nhóm** vox (bài cá nhân)
 - **Lớp**
-- **Nhóm red-team của chúng tôi trong Lab 4 (nhóm bên cạnh)**
+- **Red-team Lab 4** Tự kiểm thử bằng các phiên Codex độc lập theo thẻ của lab.
 
 ## Thành viên
 
@@ -30,7 +30,7 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 ### @VOX304
 
-- **Phần tôi đã đóng góp**
-- **Điều tôi học được**
+- **Phần thực hiện** Hồ sơ, quy tắc SQL, SLA, lineage, hợp đồng và charter của CaseCo. Bài cá nhân có Codex hỗ trợ soạn và kiểm thử.
+- **Ghi chú từ phép kiểm** Giá 0 có mã miễn cước là trường hợp cần giữ lại. Lỗi đơn vị cần được kiểm ở cột đơn vị, vì kiểu số của số tiền vẫn hợp lệ.
 
 Fork của bài lab hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản đẩy lên fork. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.

@@ -1,1 +1,18 @@
 ma_quy_tac,cde,chieu,nguong,hanh_dong,muc_do,owner,sla_khoanh_vung_gio,bao_cho
+DQ-R01,chuyen_di.gia_cuoc_vnd,Hợp lệ,0 dòng có giá cước âm,cach_ly,2,Trưởng khối Tài chính,8,Kế toán và Nhóm Phân tích kinh doanh
+DQ-R02,chuyen_di.gia_cuoc_vnd,Đầy đủ,0 chuyến thiếu giá cước,cach_ly,2,Trưởng khối Tài chính,8,Nhóm Khoa học dữ liệu
+DQ-R03,chuyen_di.trang_thai,Hợp lệ,0 dòng trống hoặc ngoài danh sách 2 giá trị,chan,1,Trưởng khối Vận hành,2,Nhóm Phân tích kinh doanh và Nhóm Khoa học dữ liệu
+DQ-R04,chuyen_di.trang_thai,Nhất quán,0 chuyến thiếu giờ kết thúc hợp lệ,cach_ly,2,Trưởng khối Vận hành,8,Nhóm Phân tích kinh doanh và Nhóm Khoa học dữ liệu
+DQ-R05,chuyen_di.tai_xe_id,Đầy đủ,0 chuyến thiếu mã tài xế,cach_ly,2,Trưởng bộ phận Vận hành Tài xế,8,Nhóm Khoa học dữ liệu
+DQ-R06,chuyen_di.tai_xe_id,Hợp lệ,0 mã ngoài mẫu TX + 4 chữ số,cach_ly,2,Trưởng bộ phận Vận hành Tài xế,8,Nhóm Khoa học dữ liệu
+DQ-R07,chuyen_di.kenh,Hợp lệ,0 dòng trống hoặc ngoài danh sách 3 giá trị,cach_ly,2,Giám đốc Kinh doanh,8,Nhóm Phân tích kinh doanh
+DQ-R08,thanh_toan.don_vi,Hợp lệ,0 dòng trống hoặc khác VND,chan,1,Trưởng khối Tài chính,2,Kế toán và Nhóm Phân tích kinh doanh
+DQ-R09,thanh_toan.so_tien,Nhất quán,Chênh lệch tuyệt đối ≤ 1.000 VND mỗi chuyến và 0 chuyến vượt ngưỡng,chan,1,Trưởng khối Tài chính,2,Kế toán và Nhóm Phân tích kinh doanh
+DQ-R10,chuyen_di.chuyen_id,Duy nhất,1 bản ghi mỗi mã và 0 bản ghi thừa,chan,1,Trưởng khối Vận hành,2,Nhóm Phân tích kinh doanh và Nhóm Khoa học dữ liệu
+DQ-R11,chuyen_di.ket_thuc_luc,Nhất quán,0 chuyến có thời lượng âm,cach_ly,2,Trưởng khối Vận hành,8,Nhóm Phân tích kinh doanh và Nhóm Khoa học dữ liệu
+DQ-R12,chuyen_di.ghi_nhan_luc,Kịp thời,Độ trễ ≤ 2 giờ mỗi chuyến và 0 chuyến vượt ngưỡng,canh_bao,3,Trưởng khối Vận hành,24,Nhóm Phân tích kinh doanh
+DQ-R13,chuyen_di.ket_thuc_luc,Kịp thời,0 mốc kết thúc sau lúc trích,cach_ly,2,Trưởng khối Vận hành,8,Nhóm Phân tích kinh doanh và Nhóm Khoa học dữ liệu
+DQ-R14,chuyen_di.gia_cuoc_vnd,Chính xác,Gắn nghi vấn khi 0 < giá cước < 5.000 VND,canh_bao,3,Trưởng khối Tài chính,24,Kế toán và Nhóm Phân tích kinh doanh
+DQ-R15,thanh_toan.so_tien,Hợp lệ,"0 giao dịch thiếu số tiền, sai kiểu số nguyên hoặc âm",chan,1,Trưởng khối Tài chính,2,Kế toán và Nhóm Phân tích kinh doanh
+DQ-R16,thanh_toan.chuyen_id,Nhất quán,0 giao dịch thành công không có chuyến tương ứng,cach_ly,2,Trưởng khối Tài chính,8,Kế toán và Nhóm Phân tích kinh doanh
+DQ-R17,chuyen_di.gia_cuoc_vnd,Hợp lệ,0 dòng có kiểu khác số nguyên,cach_ly,2,Trưởng khối Tài chính,8,Nhóm Phân tích kinh doanh và Nhóm Khoa học dữ liệu
