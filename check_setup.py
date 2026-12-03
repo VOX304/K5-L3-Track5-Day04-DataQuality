@@ -43,7 +43,7 @@ def main() -> int:
                 "xem lỗi bên dưới, rồi chạy: python3 scripts/chay_pipeline.py"):
         print(r.stdout[-2000:] + r.stderr[-2000:])
         return 1
-    r = chay("-I", "bo-thuc-hanh/bo-sung/scripts/profile.py", "du-lieu/chuyen_di_10_dong.csv")
+    r = chay("-I", "-X", "utf8", "bo-thuc-hanh/bo-sung/scripts/profile.py", "du-lieu/chuyen_di_10_dong.csv")
     if not kiem("chạy thử script hồ sơ dữ liệu trên file 10 dòng", r.returncode == 0,
                 "xem lỗi bên dưới"):
         print(r.stdout[-2000:] + r.stderr[-2000:])
